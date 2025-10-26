@@ -1,0 +1,17 @@
+graph_id;name;algo;total_cost;exec_ms;ops;vertices;edges;connected;costs_equal;note
+11;small_graph_1;Prim;7;1.3569;5;3;3;true;true;
+11;small_graph_1;Kruskal;7;3.7137;19;3;3;true;true;
+12;small_graph_2;Prim;8;0.0261;5;3;3;true;true;
+12;small_graph_2;Kruskal;8;0.0321;17;3;3;true;true;
+21;medium_graph_1;Prim;10;0.0361;9;5;5;true;true;
+21;medium_graph_1;Kruskal;10;0.0326;35;5;5;true;true;
+22;medium_graph_2;Prim;18;0.0412;9;5;5;true;true;
+22;medium_graph_2;Kruskal;18;0.0323;35;5;5;true;true;
+31;large_graph_1;Prim;33;0.0352;13;7;7;true;true;
+31;large_graph_1;Kruskal;33;0.0467;56;7;7;true;true;
+32;large_graph_2;Prim;27;0.0467;13;7;7;true;true;
+32;large_graph_2;Kruskal;27;0.0417;53;7;7;true;true;
+41;big_22_nodes;Prim;69;0.1953;54;22;32;true;true;
+41;big_22_nodes;Kruskal;69;0.1769;199;22;32;true;true;
+42;big_28_nodes_dense;Prim;66;0.255;70;28;41;true;true;
+42;big_28_nodes_dense;Kruskal;66;0.2502;261;28;41;true;true;

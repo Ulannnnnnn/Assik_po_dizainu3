@@ -1,0 +1,932 @@
+{
+  "results": [
+    {
+      "graph_id": 11,
+      "name": "small_graph_1",
+      "input_stats": {
+        "vertices": 3,
+        "edges": 3
+      },
+      "prim": {
+        "mst_edges": [
+          {
+            "from": "A",
+            "to": "B",
+            "weight": 3
+          },
+          {
+            "from": "B",
+            "to": "C",
+            "weight": 4
+          }
+        ],
+        "total_cost": 7,
+        "operations_count": 5,
+        "execution_time_ms": 1.3569,
+        "connected": true
+      },
+      "kruskal": {
+        "mst_edges": [
+          {
+            "from": "A",
+            "to": "B",
+            "weight": 3
+          },
+          {
+            "from": "B",
+            "to": "C",
+            "weight": 4
+          }
+        ],
+        "total_cost": 7,
+        "operations_count": 19,
+        "execution_time_ms": 3.7137,
+        "connected": true
+      },
+      "costs_equal": true,
+      "note": ""
+    },
+    {
+      "graph_id": 12,
+      "name": "small_graph_2",
+      "input_stats": {
+        "vertices": 3,
+        "edges": 3
+      },
+      "prim": {
+        "mst_edges": [
+          {
+            "from": "X",
+            "to": "Y",
+            "weight": 2
+          },
+          {
+            "from": "X",
+            "to": "Z",
+            "weight": 6
+          }
+        ],
+        "total_cost": 8,
+        "operations_count": 5,
+        "execution_time_ms": 0.0261,
+        "connected": true
+      },
+      "kruskal": {
+        "mst_edges": [
+          {
+            "from": "X",
+            "to": "Y",
+            "weight": 2
+          },
+          {
+            "from": "X",
+            "to": "Z",
+            "weight": 6
+          }
+        ],
+        "total_cost": 8,
+        "operations_count": 17,
+        "execution_time_ms": 0.0321,
+        "connected": true
+      },
+      "costs_equal": true,
+      "note": ""
+    },
+    {
+      "graph_id": 21,
+      "name": "medium_graph_1",
+      "input_stats": {
+        "vertices": 5,
+        "edges": 5
+      },
+      "prim": {
+        "mst_edges": [
+          {
+            "from": "A",
+            "to": "B",
+            "weight": 2
+          },
+          {
+            "from": "A",
+            "to": "C",
+            "weight": 3
+          },
+          {
+            "from": "C",
+            "to": "E",
+            "weight": 1
+          },
+          {
+            "from": "B",
+            "to": "D",
+            "weight": 4
+          }
+        ],
+        "total_cost": 10,
+        "operations_count": 9,
+        "execution_time_ms": 0.0361,
+        "connected": true
+      },
+      "kruskal": {
+        "mst_edges": [
+          {
+            "from": "C",
+            "to": "E",
+            "weight": 1
+          },
+          {
+            "from": "A",
+            "to": "B",
+            "weight": 2
+          },
+          {
+            "from": "A",
+            "to": "C",
+            "weight": 3
+          },
+          {
+            "from": "B",
+            "to": "D",
+            "weight": 4
+          }
+        ],
+        "total_cost": 10,
+        "operations_count": 35,
+        "execution_time_ms": 0.0326,
+        "connected": true
+      },
+      "costs_equal": true,
+      "note": ""
+    },
+    {
+      "graph_id": 22,
+      "name": "medium_graph_2",
+      "input_stats": {
+        "vertices": 5,
+        "edges": 5
+      },
+      "prim": {
+        "mst_edges": [
+          {
+            "from": "K",
+            "to": "L",
+            "weight": 5
+          },
+          {
+            "from": "L",
+            "to": "M",
+            "weight": 3
+          },
+          {
+            "from": "M",
+            "to": "N",
+            "weight": 2
+          },
+          {
+            "from": "N",
+            "to": "O",
+            "weight": 8
+          }
+        ],
+        "total_cost": 18,
+        "operations_count": 9,
+        "execution_time_ms": 0.0412,
+        "connected": true
+      },
+      "kruskal": {
+        "mst_edges": [
+          {
+            "from": "M",
+            "to": "N",
+            "weight": 2
+          },
+          {
+            "from": "L",
+            "to": "M",
+            "weight": 3
+          },
+          {
+            "from": "K",
+            "to": "L",
+            "weight": 5
+          },
+          {
+            "from": "N",
+            "to": "O",
+            "weight": 8
+          }
+        ],
+        "total_cost": 18,
+        "operations_count": 35,
+        "execution_time_ms": 0.0323,
+        "connected": true
+      },
+      "costs_equal": true,
+      "note": ""
+    },
+    {
+      "graph_id": 31,
+      "name": "large_graph_1",
+      "input_stats": {
+        "vertices": 7,
+        "edges": 7
+      },
+      "prim": {
+        "mst_edges": [
+          {
+            "from": "A",
+            "to": "B",
+            "weight": 4
+          },
+          {
+            "from": "B",
+            "to": "C",
+            "weight": 6
+          },
+          {
+            "from": "C",
+            "to": "D",
+            "weight": 5
+          },
+          {
+            "from": "D",
+            "to": "E",
+            "weight": 8
+          },
+          {
+            "from": "E",
+            "to": "F",
+            "weight": 7
+          },
+          {
+            "from": "F",
+            "to": "G",
+            "weight": 3
+          }
+        ],
+        "total_cost": 33,
+        "operations_count": 13,
+        "execution_time_ms": 0.0352,
+        "connected": true
+      },
+      "kruskal": {
+        "mst_edges": [
+          {
+            "from": "F",
+            "to": "G",
+            "weight": 3
+          },
+          {
+            "from": "A",
+            "to": "B",
+            "weight": 4
+          },
+          {
+            "from": "C",
+            "to": "D",
+            "weight": 5
+          },
+          {
+            "from": "B",
+            "to": "C",
+            "weight": 6
+          },
+          {
+            "from": "E",
+            "to": "F",
+            "weight": 7
+          },
+          {
+            "from": "D",
+            "to": "E",
+            "weight": 8
+          }
+        ],
+        "total_cost": 33,
+        "operations_count": 56,
+        "execution_time_ms": 0.0467,
+        "connected": true
+      },
+      "costs_equal": true,
+      "note": ""
+    },
+    {
+      "graph_id": 32,
+      "name": "large_graph_2",
+      "input_stats": {
+        "vertices": 7,
+        "edges": 7
+      },
+      "prim": {
+        "mst_edges": [
+          {
+            "from": "H",
+            "to": "I",
+            "weight": 5
+          },
+          {
+            "from": "I",
+            "to": "J",
+            "weight": 2
+          },
+          {
+            "from": "J",
+            "to": "K",
+            "weight": 6
+          },
+          {
+            "from": "K",
+            "to": "L",
+            "weight": 3
+          },
+          {
+            "from": "L",
+            "to": "M",
+            "weight": 4
+          },
+          {
+            "from": "H",
+            "to": "N",
+            "weight": 7
+          }
+        ],
+        "total_cost": 27,
+        "operations_count": 13,
+        "execution_time_ms": 0.0467,
+        "connected": true
+      },
+      "kruskal": {
+        "mst_edges": [
+          {
+            "from": "I",
+            "to": "J",
+            "weight": 2
+          },
+          {
+            "from": "K",
+            "to": "L",
+            "weight": 3
+          },
+          {
+            "from": "L",
+            "to": "M",
+            "weight": 4
+          },
+          {
+            "from": "H",
+            "to": "I",
+            "weight": 5
+          },
+          {
+            "from": "J",
+            "to": "K",
+            "weight": 6
+          },
+          {
+            "from": "H",
+            "to": "N",
+            "weight": 7
+          }
+        ],
+        "total_cost": 27,
+        "operations_count": 53,
+        "execution_time_ms": 0.0417,
+        "connected": true
+      },
+      "costs_equal": true,
+      "note": ""
+    },
+    {
+      "graph_id": 41,
+      "name": "big_22_nodes",
+      "input_stats": {
+        "vertices": 22,
+        "edges": 32
+      },
+      "prim": {
+        "mst_edges": [
+          {
+            "from": "V1",
+            "to": "V5",
+            "weight": 3
+          },
+          {
+            "from": "V4",
+            "to": "V5",
+            "weight": 2
+          },
+          {
+            "from": "V4",
+            "to": "V8",
+            "weight": 2
+          },
+          {
+            "from": "V8",
+            "to": "V9",
+            "weight": 1
+          },
+          {
+            "from": "V1",
+            "to": "V2",
+            "weight": 4
+          },
+          {
+            "from": "V8",
+            "to": "V12",
+            "weight": 4
+          },
+          {
+            "from": "V2",
+            "to": "V6",
+            "weight": 4
+          },
+          {
+            "from": "V6",
+            "to": "V7",
+            "weight": 3
+          },
+          {
+            "from": "V6",
+            "to": "V10",
+            "weight": 3
+          },
+          {
+            "from": "V10",
+            "to": "V11",
+            "weight": 4
+          },
+          {
+            "from": "V3",
+            "to": "V7",
+            "weight": 5
+          },
+          {
+            "from": "V12",
+            "to": "V16",
+            "weight": 5
+          },
+          {
+            "from": "V15",
+            "to": "V16",
+            "weight": 3
+          },
+          {
+            "from": "V16",
+            "to": "V20",
+            "weight": 3
+          },
+          {
+            "from": "V19",
+            "to": "V20",
+            "weight": 4
+          },
+          {
+            "from": "V12",
+            "to": "V13",
+            "weight": 5
+          },
+          {
+            "from": "V13",
+            "to": "V14",
+            "weight": 2
+          },
+          {
+            "from": "V14",
+            "to": "V18",
+            "weight": 2
+          },
+          {
+            "from": "V17",
+            "to": "V18",
+            "weight": 1
+          },
+          {
+            "from": "V18",
+            "to": "V22",
+            "weight": 4
+          },
+          {
+            "from": "V21",
+            "to": "V22",
+            "weight": 5
+          }
+        ],
+        "total_cost": 69,
+        "operations_count": 54,
+        "execution_time_ms": 0.1953,
+        "connected": true
+      },
+      "kruskal": {
+        "mst_edges": [
+          {
+            "from": "V8",
+            "to": "V9",
+            "weight": 1
+          },
+          {
+            "from": "V17",
+            "to": "V18",
+            "weight": 1
+          },
+          {
+            "from": "V4",
+            "to": "V5",
+            "weight": 2
+          },
+          {
+            "from": "V13",
+            "to": "V14",
+            "weight": 2
+          },
+          {
+            "from": "V4",
+            "to": "V8",
+            "weight": 2
+          },
+          {
+            "from": "V14",
+            "to": "V18",
+            "weight": 2
+          },
+          {
+            "from": "V6",
+            "to": "V7",
+            "weight": 3
+          },
+          {
+            "from": "V15",
+            "to": "V16",
+            "weight": 3
+          },
+          {
+            "from": "V1",
+            "to": "V5",
+            "weight": 3
+          },
+          {
+            "from": "V6",
+            "to": "V10",
+            "weight": 3
+          },
+          {
+            "from": "V16",
+            "to": "V20",
+            "weight": 3
+          },
+          {
+            "from": "V1",
+            "to": "V2",
+            "weight": 4
+          },
+          {
+            "from": "V10",
+            "to": "V11",
+            "weight": 4
+          },
+          {
+            "from": "V19",
+            "to": "V20",
+            "weight": 4
+          },
+          {
+            "from": "V2",
+            "to": "V6",
+            "weight": 4
+          },
+          {
+            "from": "V8",
+            "to": "V12",
+            "weight": 4
+          },
+          {
+            "from": "V18",
+            "to": "V22",
+            "weight": 4
+          },
+          {
+            "from": "V3",
+            "to": "V4",
+            "weight": 5
+          },
+          {
+            "from": "V12",
+            "to": "V13",
+            "weight": 5
+          },
+          {
+            "from": "V21",
+            "to": "V22",
+            "weight": 5
+          },
+          {
+            "from": "V12",
+            "to": "V16",
+            "weight": 5
+          }
+        ],
+        "total_cost": 69,
+        "operations_count": 199,
+        "execution_time_ms": 0.1769,
+        "connected": true
+      },
+      "costs_equal": true,
+      "note": ""
+    },
+    {
+      "graph_id": 42,
+      "name": "big_28_nodes_dense",
+      "input_stats": {
+        "vertices": 28,
+        "edges": 41
+      },
+      "prim": {
+        "mst_edges": [
+          {
+            "from": "A1",
+            "to": "A2",
+            "weight": 2
+          },
+          {
+            "from": "A1",
+            "to": "A4",
+            "weight": 2
+          },
+          {
+            "from": "A3",
+            "to": "A4",
+            "weight": 2
+          },
+          {
+            "from": "A3",
+            "to": "A6",
+            "weight": 3
+          },
+          {
+            "from": "A4",
+            "to": "A5",
+            "weight": 4
+          },
+          {
+            "from": "A5",
+            "to": "A8",
+            "weight": 2
+          },
+          {
+            "from": "A8",
+            "to": "A9",
+            "weight": 2
+          },
+          {
+            "from": "A9",
+            "to": "A12",
+            "weight": 2
+          },
+          {
+            "from": "A7",
+            "to": "A8",
+            "weight": 3
+          },
+          {
+            "from": "A12",
+            "to": "A13",
+            "weight": 3
+          },
+          {
+            "from": "A13",
+            "to": "A16",
+            "weight": 2
+          },
+          {
+            "from": "A15",
+            "to": "A16",
+            "weight": 2
+          },
+          {
+            "from": "A15",
+            "to": "A18",
+            "weight": 3
+          },
+          {
+            "from": "A18",
+            "to": "A19",
+            "weight": 3
+          },
+          {
+            "from": "A19",
+            "to": "A22",
+            "weight": 3
+          },
+          {
+            "from": "A21",
+            "to": "A22",
+            "weight": 3
+          },
+          {
+            "from": "A20",
+            "to": "A21",
+            "weight": 2
+          },
+          {
+            "from": "A21",
+            "to": "A24",
+            "weight": 2
+          },
+          {
+            "from": "A24",
+            "to": "A25",
+            "weight": 1
+          },
+          {
+            "from": "A17",
+            "to": "A20",
+            "weight": 2
+          },
+          {
+            "from": "A25",
+            "to": "A28",
+            "weight": 2
+          },
+          {
+            "from": "A27",
+            "to": "A28",
+            "weight": 2
+          },
+          {
+            "from": "A25",
+            "to": "A26",
+            "weight": 3
+          },
+          {
+            "from": "A23",
+            "to": "A26",
+            "weight": 3
+          },
+          {
+            "from": "A13",
+            "to": "A14",
+            "weight": 4
+          },
+          {
+            "from": "A11",
+            "to": "A14",
+            "weight": 3
+          },
+          {
+            "from": "A10",
+            "to": "A11",
+            "weight": 1
+          }
+        ],
+        "total_cost": 66,
+        "operations_count": 70,
+        "execution_time_ms": 0.255,
+        "connected": true
+      },
+      "kruskal": {
+        "mst_edges": [
+          {
+            "from": "A10",
+            "to": "A11",
+            "weight": 1
+          },
+          {
+            "from": "A24",
+            "to": "A25",
+            "weight": 1
+          },
+          {
+            "from": "A1",
+            "to": "A2",
+            "weight": 2
+          },
+          {
+            "from": "A3",
+            "to": "A4",
+            "weight": 2
+          },
+          {
+            "from": "A8",
+            "to": "A9",
+            "weight": 2
+          },
+          {
+            "from": "A15",
+            "to": "A16",
+            "weight": 2
+          },
+          {
+            "from": "A20",
+            "to": "A21",
+            "weight": 2
+          },
+          {
+            "from": "A27",
+            "to": "A28",
+            "weight": 2
+          },
+          {
+            "from": "A1",
+            "to": "A4",
+            "weight": 2
+          },
+          {
+            "from": "A5",
+            "to": "A8",
+            "weight": 2
+          },
+          {
+            "from": "A9",
+            "to": "A12",
+            "weight": 2
+          },
+          {
+            "from": "A13",
+            "to": "A16",
+            "weight": 2
+          },
+          {
+            "from": "A17",
+            "to": "A20",
+            "weight": 2
+          },
+          {
+            "from": "A21",
+            "to": "A24",
+            "weight": 2
+          },
+          {
+            "from": "A25",
+            "to": "A28",
+            "weight": 2
+          },
+          {
+            "from": "A7",
+            "to": "A8",
+            "weight": 3
+          },
+          {
+            "from": "A12",
+            "to": "A13",
+            "weight": 3
+          },
+          {
+            "from": "A18",
+            "to": "A19",
+            "weight": 3
+          },
+          {
+            "from": "A21",
+            "to": "A22",
+            "weight": 3
+          },
+          {
+            "from": "A25",
+            "to": "A26",
+            "weight": 3
+          },
+          {
+            "from": "A3",
+            "to": "A6",
+            "weight": 3
+          },
+          {
+            "from": "A11",
+            "to": "A14",
+            "weight": 3
+          },
+          {
+            "from": "A15",
+            "to": "A18",
+            "weight": 3
+          },
+          {
+            "from": "A19",
+            "to": "A22",
+            "weight": 3
+          },
+          {
+            "from": "A23",
+            "to": "A26",
+            "weight": 3
+          },
+          {
+            "from": "A4",
+            "to": "A5",
+            "weight": 4
+          },
+          {
+            "from": "A13",
+            "to": "A14",
+            "weight": 4
+          }
+        ],
+        "total_cost": 66,
+        "operations_count": 261,
+        "execution_time_ms": 0.2502,
+        "connected": true
+      },
+      "costs_equal": true,
+      "note": ""
+    }
+  ]
+}
